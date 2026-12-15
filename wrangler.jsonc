@@ -74,12 +74,12 @@
   // this; /api/download never reads it, which is what keeps the resolve path
   // free of database latency. See the accounts design doc.
   "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "social-media-downloader",
-      "database_id": "a8831143-b1d2-43a6-916b-e1ac27349fb1"
-    }
-  ],
+  {
+    "binding": "DB",
+    "database_name": "curator-db",
+    "database_id": "1b09fe2d-f5e4-41bc-a088-7c6646dd8a2a"
+  }
+],
 
   // Native binaries can't run on workerd (no subprocesses, no writable FS), so
   // the yt-dlp / ffmpeg packages are aliased to a stub that throws on use. The
